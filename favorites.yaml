@@ -1,0 +1,13 @@
+programming: 
+    - python
+    - c++
+    - Java
+laptop: 
+    brand: "Lenovo"
+    ram: "256GB"
+    os: "Windows"
+movies:
+    - title: "NBK"
+      year: 2008
+    - title: "RAMA"
+      year: 2010

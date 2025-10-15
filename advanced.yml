@@ -1,0 +1,7 @@
+person:
+  {name: "Teja",age: !!int "25" ,nickname: null }
+
+---
+
+fruits:
+  ["apple", "guava", "grapes"]

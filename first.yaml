@@ -1,0 +1,5 @@
+full name: "Tirumala Teja Yegineni"
+age: 25
+city: Vijayawada
+is_student: True     #Boolean
+greeting: "Hello world"

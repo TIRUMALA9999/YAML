@@ -1,0 +1,21 @@
+team:
+- name: "Teja"
+  role: admin
+  skills: 
+      - python
+      - Java
+      - C++
+
+- name: "Raja"
+  role: developer
+  skills:
+      - docker
+      - kubernetes
+      - golang
+
+- name: "Kaja"
+  role: devops
+  skills:
+      - ansible
+      - jenkins
+      - git
